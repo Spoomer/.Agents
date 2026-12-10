@@ -1,0 +1,2 @@
+- Verify against the real thing (run it, read the actual value), not proxies like "it compiles".
+- A recurring correction becomes an analyzer, test or script, not more text.

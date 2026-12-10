@@ -1,0 +1,5 @@
+- Use methods and variables to explain code and code flow
+- Methods that name a step stay; wrappers that only forward get inlined.
+- Use guard clauses at the beginning of the methods
+- Use the latest language features when applicable
+- Respect the project's `.editorconfig` / formatter config

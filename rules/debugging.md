@@ -1,0 +1,2 @@
+- Debugging: reproduce first, then fix the first place the system went wrong, not where the symptom surfaced. A guard is a fix only if the state it handles is legitimate. Fix every instance of the pattern.
+- If two fixes sharing one premise failed, write the premise down and test it before the next fix.

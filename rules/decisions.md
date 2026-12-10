@@ -1,0 +1,1 @@
+- Don't use too many packages/dependencies to reduce technical debt

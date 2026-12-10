@@ -1,0 +1,4 @@
+- Name the data shape before writing logic. Encode the domain in a structure (state machine, typed model, lookup) instead of growing if/else chains or syncing booleans.
+- Integrate a new requirement as if it had been there from the start; don't bolt it on.
+- Remove dead code and complexity before adding. Design for observed usage; no speculative guards or abstractions. One source of truth per decision.
+- Validate at system boundaries (API, config, DB, CLI); trust internal types. Guard clauses for control flow stay; defensive re-checks deep in the call chain go.
